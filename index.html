@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Логистика из Китая — от завода до склада</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+		/>
+		<link rel="stylesheet" href="/src/style.css" />
+	</head>
+	<body>
+		<!-- Truck video scene (shows instead of globe for stage 07) -->
+		<div id="truck-scene">
+			<video
+				id="truck-video"
+				src="./istockphoto-831665562-640_adpp_is.mp4"
+				muted
+				loop
+				playsinline
+				preload="none"
+			></video>
+			<div id="truck-vignette"></div>
+			<div id="truck-title">
+				<span>Владивосток</span>
+				<div id="truck-road"></div>
+				<span>Москва</span>
+			</div>
+		</div>
+
+		<!-- Fixed globe canvas behind everything -->
+		<div id="globe-wrap">
+			<canvas id="globe-canvas"></canvas>
+			<div id="hud">
+				<div id="hud-inner">
+					<span class="hud-city">Шэньчжэнь</span>
+					<div class="hud-track">
+						<div id="hud-fill"></div>
+						<div id="hud-dot"></div>
+					</div>
+					<span class="hud-city">Москва</span>
+				</div>
+				<div id="hud-label"></div>
+			</div>
+		</div>
+
+		<!-- Scrollable overlay -->
+		<div id="scroll-wrap">
+			<section id="hero">
+				<div class="hero-inner">
+					<div class="badge">ПОЛНЫЙ МАРШРУТ</div>
+					<h1>Из Китая<br />на ваш склад</h1>
+					<p>
+						Весь путь товара — от оплаты поставщику<br />до приёмки. Реальные
+						сроки, стоимость и документы.
+					</p>
+					<div class="hero-stats">
+						<div class="hstat">
+							<span class="hstat-n">45–75</span
+							><span class="hstat-l">дней</span>
+						</div>
+						<div class="hstat-sep"></div>
+						<div class="hstat">
+							<span class="hstat-n">8</span><span class="hstat-l">этапов</span>
+						</div>
+						<div class="hstat-sep"></div>
+						<div class="hstat">
+							<span class="hstat-n">$3–8</span
+							><span class="hstat-l">за кг итого</span>
+						</div>
+					</div>
+					<div class="scroll-cue">
+						<div class="mouse"><div class="mouse-wheel"></div></div>
+						<span>Прокрутите, чтобы пройти маршрут</span>
+					</div>
+				</div>
+			</section>
+
+			<div id="stages"></div>
+
+			<section id="finale">
+				<div class="finale-inner">
+					<div class="finale-check">✓</div>
+					<h2>Товар доставлен</h2>
+					<div class="finale-grid">
+						<div class="fcard">
+							<span class="fcard-n">45–75</span
+							><span class="fcard-l">дней в пути</span>
+						</div>
+						<div class="fcard">
+							<span class="fcard-n">$3–8/кг</span
+							><span class="fcard-l">полная стоимость</span>
+						</div>
+						<div class="fcard">
+							<span class="fcard-n">3</span
+							><span class="fcard-l">таможни пройдено</span>
+						</div>
+					</div>
+					<p class="finale-sub">
+						Готов к продаже, маркетплейсу или дальнейшей дистрибуции
+					</p>
+				</div>
+			</section>
+		</div>
+
+		<script type="module" src="/src/main.js"></script>
+	</body>
+</html>
